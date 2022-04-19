@@ -1,5 +1,7 @@
 This is a basic guide to setting up your models.
 
+## Basic configuration
+
 ```js
 import { Model } from '@eloqjs/core'
 
