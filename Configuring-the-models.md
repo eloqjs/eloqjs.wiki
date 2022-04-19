@@ -1,5 +1,3 @@
-> The documentation still in development and will be available soon on [https://eloqjs.com](https://eloqjs.com)
-
 This is a basic guide to setting up your models.
 
 ```js
