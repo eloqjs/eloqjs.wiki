@@ -89,7 +89,7 @@ interface Post extends ModelProperties<typeof Post> {
 class Post extends Model {
   static entity = 'posts'
 
-  constructor(data: ModelInput<typeof Post>, collection?: Collection<User>, options?: ModelOptions) {
+  constructor(data: ModelInput<typeof Post>, collection?: Collection<Post>, options?: ModelOptions) {
     super(data, collection, options)
   }
 
@@ -176,7 +176,7 @@ class Post extends Model {
 
   static entity = 'posts'
 
-  constructor(data: PostInput, collection?: Collection<User>, options?: ModelOptions) {
+  constructor(data: PostInput, collection?: Collection<Post>, options?: ModelOptions) {
     super(data, collection, options)
   }
 
